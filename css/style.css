@@ -1,0 +1,989 @@
+/*
+Theme Name: Astra Child
+Theme URI: https://wpastra.com/
+Template: astra
+Author: Brainstorm Force
+Author URI: https://wpastra.com/about/?utm_source=theme_preview&utm_medium=author_link&utm_campaign=astra_theme
+Description: Astra is fast, fully customizable &amp; beautiful WordPress theme suitable for blog, personal portfolio, business website and WooCommerce storefront. It is very lightweight (less than 50KB on frontend) and offers unparalleled speed. Built with SEO in mind, Astra comes with Schema.org code integrated and is Native AMP ready so search engines will love your site. It offers special features and templates so it works perfectly with all page builders like Elementor, Beaver Builder, Visual Composer, SiteOrigin, Divi, etc. Some of the other features: # WooCommerce Ready # Responsive # RTL &amp; Translation Ready # Extendible with premium addons # Regularly updated # Designed, Developed, Maintained &amp; Supported by Brainstorm Force. Looking for a perfect base theme? Look no further. Astra is fast, fully customizable and WooCommerce ready theme that you can use for building any kind of website!
+Tags: custom-menu,custom-logo,entertainment,one-column,two-columns,left-sidebar,e-commerce,right-sidebar,custom-colors,editor-style,featured-images,full-width-template,microformats,post-formats,rtl-language-support,theme-options,threaded-comments,translation-ready,blog
+Version: 4.1.5.1684706589
+Updated: 2023-05-22 01:03:09
+
+*/
+
+blockquote {
+    border: none;
+    font-size: 1em!important;
+}
+
+#info blockquote {
+font-style: normal;
+padding: 0;
+margin: 0;
+padding-left: 40px;
+}
+
+#info p {
+padding-left: 40px;
+}
+
+#info strong {     font-weight: 600;
+    color: #1F619C;
+    text-transform: uppercase;
+}
+
+
+#special blockquote {
+    border: none;
+    padding: 1em 0;
+    font-style: normal;
+    font-size: 1em!important;
+}
+#primary {
+    margin-top: 0;
+    padding-top: 0;
+}
+h1 {
+    font-weight: 600;
+    color: #1F619C;
+    text-transform: uppercase;
+}
+
+.custom-logo {width: 220px;  height: auto; }
+
+a img {
+    -moz-transition: opacity 1s ease;
+    -webkit-transition: opacity 1s ease;
+    -o-transition: opacity 1s ease;
+    transition: opacity 1s ease;
+}
+a img:hover {
+    opacity: 0.7;
+    -ms-filter: progid:DXImageTransform.Microsoft.Alpha(Opacity = 70);
+    filter: alpha(opacity = 70);
+    *zoom: 1;
+}
+
+.h1_catzag
+{
+    color: var( --e-global-color-astglobalcolor5 );
+text-shadow: 0px 0px 10px rgba(10.793152173913045, 19.862338846880885, 50.15000000000001, 0.79);
+font-size: 3.3em;
+font-weight: 700;
+text-transform: uppercase;
+line-height: 1em;
+	text-align:center;
+
+}
+
+.pagezag, .subpagezag {  
+color: var( --e-global-color-astglobalcolor5 );
+text-shadow: 0px 0px 10px rgba(10.793152173913045, 19.862338846880885, 50.15000000000001, 0.79);
+text-transform: uppercase;
+line-height: 1em;
+text-align:center;
+}
+
+.pagezag, .subpagezag {   font-family: 'Rubik',sans-serif;}
+
+.pagezag {
+  font-size: 4em;
+  font-weight: 700;
+}
+
+.subpagezag
+{
+font-size: 2em;
+font-weight: 300;
+}
+
+.desktop {
+    display: block;
+}
+.phone {
+    display: none !important;
+}
+
+
+.rank-math-breadcrumb {
+    padding: 20px 0 0;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+.breadcrumbs {
+    padding: 10px 0 0;
+    text-transform: uppercase;
+}
+.rank-math-breadcrumb a, .breadcrumbs a {
+    color: #1e73be;
+}
+.rank-math-breadcrumb a:hover, .breadcrumbs a:hover {
+text-decoration: underline;
+}
+
+
+.single-post .site-content > .ast-container {
+  max-width: 100%;
+	padding:0;
+    padding-bottom: 2px;
+}
+
+.ast-container {
+
+}
+
+.add_link {
+    margin: 50px auto 80px; 
+}
+.add_link p {
+    padding: 5px 0;
+}   
+
+
+/*price*/
+
+#price {
+    margin: 0 auto;
+    padding: 0 1em;
+}    
+
+#price .important {
+    color: #1c2044;
+    font-size: 0.9em;
+    padding: 1em 0 0;
+    font-style: italic;
+}
+#price .important span {
+    color: #e61271;
+     font-style:normal;
+    font-size: 1em;
+}
+.price_part {
+    margin-bottom: 0;
+    font-weight: 400;
+    color: #1c2044;
+    font-size: 1.3em;
+    line-height: normal;
+    text-transform: uppercase;
+}
+.price_part:after {
+    display: block;
+    background-color: transparent;
+    height: 3px;
+    content: "";
+    border-left: 5em solid #3a9ad9;
+    margin: 0.5em 0;
+}
+
+#price_alert {
+  color: #8a6d3b;
+  background-color: #fcf8e3;
+  border-left: 3px solid #f9f0c3;
+  padding: 1em;
+  font-size: 0.8rem;
+    
+}
+
+#content-price {
+    background-color: rgba(190,203,208,0.2);
+    line-height: 1.1em;
+    padding: 1.5em;
+    margin: 2em 0;
+}
+#content-price h2, .subzag {
+    font-weight: 700;
+    color:#1F619C;
+    font-size: 1.5em;
+    line-height: normal;
+    text-transform: uppercase;
+    margin: 25px 0 15px;
+}
+
+.note_descr {
+    background-color: rgba(58,154,217,0.1);
+    color: #1c2044;
+    font-size: 0.8em;
+    line-height: 1.2em;
+    border-top: 4px solid #3a9ad9;
+    letter-spacing: 0.5px;
+    padding: 1em;
+}
+.note_descr ul, .note_descr p, .note_descr li {
+    list-style: none;
+    padding: 1px 3px;
+    margin: 0;
+}
+.note_descr li:before {
+  content: "-";
+margin-right: 3px;
+}
+.note_descr hr {
+    background-color: #3a9ad9;
+    color: #3a9ad9;
+    border: none;
+    height: 1px;
+    margin: 20px 0;
+}
+
+
+/*price-nav*/
+#price-nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 0.5fr;
+    grid-gap: 0.5vw;
+    padding: 2em 0;
+}
+#price-nav-main {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    grid-template-rows: 1fr;
+    grid-gap: 1vw;
+    padding: 1em 0;
+}
+#price-nav > div, #price-nav-main > div {
+    font-weight: 600;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    text-align: center;
+}
+#price-nav > div:hover, #price-nav-main > div:hover {
+    cursor: pointer;
+}
+#price-nav > div img, #price-nav-main > div img {
+    width: 30%;
+    cursor: pointer;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;
+    -moz-transition: 0.3s linear;
+    -webkit-transition: 0.3s linear;
+    -o-transition: 0.3s linear;
+    transition: 0.3s linear;
+    -khtml-border-radius: 50%;
+}
+#price-nav > div a, #price-nav-main > div a {
+    display: block;
+    background-color: #f1f1f1;
+    color: #212121;
+    border: 1px solid  #f1f1f1;
+    -moz-transition: 0.3s linear;
+    -webkit-transition: 0.3s linear;
+    -o-transition: 0.3s linear;
+    transition: 0.3s linear;
+    padding: 10px;
+}
+#price-nav > div a:hover, #price-nav > div a:focus {
+    display: block;
+    background-color: #3a9ad9;
+    color: #fff;
+    border: 1px solid  #3a9ad9;
+}
+#price-nav-main > div a:hover, #price-nav-main > div a:focus {
+    display: block;
+    background-color: #1c2044;
+    color: #fff;
+    border: 1px solid  #fff;
+}
+#price-nav > div .current, #price-nav > div .current:hover, #price-nav-main > div .current, #price-nav-main > div .current:hover {
+    background-color: #1c2044;
+    color: #fff;
+    border: 1px solid  #fff;
+}
+
+
+/*grid_price*/
+#grid_price {
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    grid-template-rows: 0.5fr;
+    grid-gap: 0,5vw;
+}
+#grid_price > div {
+    border-bottom: 1px dotted #1c2044;
+    font-size: 1.05em;
+    line-height: 1.1em;
+    padding: 0.7em 0;
+}
+#grid_price b {
+    color: #1c2044;
+}
+#grid_price i {
+    color: #e61271;
+}
+#grid_price .cena {
+    text-align: center;
+}
+#grid_price .cena  strong {
+    color: #3A9AD9;
+    font-size: 1.3em;
+}
+
+/* filternav */
+#filter-nav {
+    display: grid;
+    grid-template-columns: repeat( auto-fill, minmax(150px, 1fr));
+    grid-template-rows: 0.5fr;
+    grid-gap: 0.5vw;
+}
+#filter-nav > div {
+    font-weight: 500;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    text-align: center;
+}
+#filter-nav > div:hover {
+    cursor: pointer;
+}
+#filter-nav > div a {
+    display: block;
+    background-color: #fff;
+    color: #1F619C;
+    border: 1px solid  #1F619C;
+    -moz-transition: 0.3s linear;
+    -webkit-transition: 0.3s linear;
+    -o-transition: 0.3s linear;
+    transition: 0.3s linear;
+    padding: 10px;
+}
+#filter-nav > div a:hover {
+    display: block;
+    background-color: rgba(58,154,217,0.2);
+    color: #1F619C;
+    border: 1px solid  #3a9ad9;
+}
+#filter-nav > div .current, #filter-nav > div .current:hover {
+    background-color: #3a9ad9;
+    color: #fff;
+    border: 1px solid  #3a9ad9;
+}
+
+
+
+/* teamlist */
+.teamlist_content {
+    margin: 0 auto 100px;
+}
+#all-teamlist {
+    padding: 0;
+    margin: 2em 0;
+}
+
+#teamlist {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr;
+    grid-gap: 1vw;
+}
+#teamlist  > div {
+    text-align: center;
+    padding: 1.5em;
+    border: 1px solid #F6F7F7;
+    background: #f2f5f7;
+}
+#teamlist > div img {
+    width: 99%;
+    border: 1px #fff solid;
+    cursor: pointer;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;
+    -moz-transition: 0.3s linear;
+    -webkit-transition: 0.3s linear;
+    -o-transition: 0.3s linear;
+    transition: 0.3s linear;
+    -khtml-border-radius: 50%;
+}
+#teamlist > div  img:hover {
+    -moz-transform: scale(1.05);
+    -webkit-transform: scale(1.05);
+    -o-transform: scale(1.05);
+    transform: scale(1.05);
+}
+
+#teamlist > div .box-img img {
+    -moz-transition-duration: .3s;
+    -webkit-transition-duration: .3s;
+    -o-transition-duration: .3s;
+    transition-duration: .3s;
+}
+#teamlist > div  .box-title {
+    padding-top: 1em;
+    font-weight: 700;
+    font-size: 1.2em;
+    text-transform: uppercase;
+}
+#teamlist > div .box-description {
+    font-weight: 400;
+    padding-top: 0.5em;
+    font-size: 0.9rem;
+    line-height: normal;
+    text-transform: none;
+}
+
+
+
+/*trenerinfo*/
+#trenerinfo {
+    display: grid;
+    grid-template-columns: 3fr 5fr;
+    grid-template-rows: 0fr;
+    grid-gap: 1vw;
+}
+#trenerinfo  > div {
+    text-align: left;
+    padding: 0 1em;
+}
+#trenerinfo > div  .info_trener {
+    font-weight: 300;
+    font-size: 1.1em;
+}
+#trenerinfo .trener_pers {
+  font-weight: 500;
+    letter-spacing: 1px;
+}
+ 
+.service_list a:hover {
+    border-bottom: 1px dotted #337ab7;
+}
+
+#trenerinfo img.photo {
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;
+    -khtml-border-radius: 50%;
+    padding: 20px;
+}
+
+.subzag h1 {
+    font-size: 30px;
+    text-align: left;
+}
+
+
+.blockquote-4 {
+    font-weight: 100;
+    font-size: 16px;
+    position: relative;
+    border: 2px solid #337ab7;
+    -moz-border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -o-border-radius: 20px;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 16px 16px 46px;
+}
+.blockquote-4::after {
+    width: 40px;
+    left: 50px;
+    position: absolute;
+    top: -40px;
+    border: 2px solid #337ab7;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -o-box-sizing: border-box;
+    box-sizing: border-box;
+    height: 40px;
+    -moz-border-radius: 0 50px 0 0;
+    -webkit-border-radius: 0 50px 0 0;
+    -o-border-radius: 0 50px 0 0;
+    border-radius: 0 50px 0 0;
+    content: "";
+    border-left: none;
+    z-index: 2;
+    border-top: none;
+}
+.blockquote-4::before {
+    width: 80px;
+    left: 50px;
+    position: absolute;
+    top: -3px;
+    border: 6px solid #fff;
+    content: "";
+    z-index: 1;
+}
+
+/*timetable*/
+.timetable_content {
+    margin: 0 auto 100px;
+}
+#all-timetable {
+    border: 1px solid #ccc;
+    padding: 1em;
+    margin: 1em 0;
+}
+
+
+#timetable-th {
+    margin-top: 2em;
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    grid-template-rows: auto;
+    grid-gap: 0.5vw;
+}
+#timetable-th > div {
+    text-align: left;
+}
+#timetable-th-col2 {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: auto;
+    grid-gap: 0.5vw;
+}
+#timetable-th-col2 >div {
+    background-color: #3a9ad9;
+    color: #fff;
+    text-align: center;
+}
+#timetable {
+    margin-top: 1em;
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    grid-template-rows: auto;
+    grid-gap: 0.5vw;
+}
+#timetable > div {
+    text-align: left;
+}
+#timetable-col1 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: auto;
+    grid-gap: 0.5vw;
+}
+#timetable-col1 > div {
+    background-color: rgba(241,241,241,0.50);
+    color: #1c2044;
+    border: none;
+    text-align: left;
+    padding: 0 0.5em;
+}
+#timetable-col1 > div span {
+    display: none;
+    height: 0;
+    visibility: hidden;
+}
+#timetable-col2 {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: auto;
+    grid-gap: 0.5vw;
+}
+#timetable-col2 >div {
+    vertical-align: middle;
+    background-color: rgba(241,241,241,0.50);
+    color: #1c2044;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+    text-align: center;
+}
+#timetable .fa-lock {
+    color: #e61271;
+}
+#timetable-col1 > div, #timetable-col2> div {     font-size: 0.95em;  vertical-align: middle;}
+
+#links-button {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 1vw;
+    grid-template-rows: auto;
+    margin: 2em 0;
+}
+#links-button > div {
+    text-align: left;
+    padding: 1em 0;
+}
+.button {
+font-weight: 700;
+  padding: 15px 20px;   
+}
+
+.color1 {
+    background-color: #3a9ad9;
+}
+.color2 {
+    background-color: #e61271;
+}
+.color1:hover, .color1:focus {
+    background-color: #1e73be;
+    color: #fff;
+}
+.color2:hover, .color2:focus {
+    background-color: #bc0f5d;
+    color: #fff;
+}
+
+/* service */
+#personal {
+    background: rgba(190,203,208,0.1);
+    padding: 2em;
+   
+}
+#personal h2 {
+    color: #e61271;
+}
+#personal > div {
+    color: #1c2044;
+    line-height: 1.2em;
+    padding: 0.5em;
+    padding-left: 0;
+}  
+
+#trener { 
+padding: 1em 2em ;
+margin: 2em 0;
+background: rgba(190,203,208,0.1);
+}
+
+
+#trener_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr;
+    grid-gap: 1vw;
+}
+#trener_grid  > div {
+    text-align: left;
+    padding: 2em 2em 2em 0;
+}
+#trener_grid > div img {
+    width: 50%;
+    border: 1px #fff solid;
+    cursor: pointer;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;
+    -moz-transition: 0.3s linear;
+    -webkit-transition: 0.3s linear;
+    -o-transition: 0.3s linear;
+    transition: 0.3s linear;
+    -khtml-border-radius: 50%;
+}
+#trener_grid > div  img:hover {
+    -moz-transform: scale(1.05);
+    -webkit-transform: scale(1.05);
+    -o-transform: scale(1.05);
+    transform: scale(1.05);
+}
+#trener_grid > div .box-img img {
+    -moz-transition-duration: .3s;
+    -webkit-transition-duration: .3s;
+    -o-transition-duration: .3s;
+    transition-duration: .3s;
+}
+#trener_grid > div  .box-title {
+    padding-top: 1em;
+    font-weight: 700;
+    color: #1c2044;
+    font-size: 1em;
+    text-transform: uppercase;
+}
+#trener_grid > div .box-description {
+    font-weight: 300;
+    color: #1C2044;  
+    font-size: 0.9em;
+    line-height: normal;
+    text-transform: none;
+}
+
+
+
+.box-title a {
+    color: #1e73be;
+}
+.box-title a:hover {
+       color: #1F619C;
+}
+div .box-description {
+    color: #1C2044;
+}
+
+
+
+
+ .badge {
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 1px;
+    font-size: 0.9em; 
+    color: #1F619C;
+} 
+
+
+footer {margin-top:3em;}
+
+
+@media (max-width: 1200px)
+{
+.h1_catzag     {    font-size: 2.5em; padding: 0 20px;}
+.pagezag        {    font-size: 2.5em; }
+.subpagezag  {    font-size: 1.25em;	padding: 0 20px;    }    
+
+/* service */
+    
+#trener_grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(1, 1fr);
+}
+#trener_grid  > div {
+    text-align: center;
+    padding: 2em;
+}
+#trener_grid > div img {
+    width: 75%;
+    cursor: pointer;
+}
+#trener_grid > div  .box-title {
+    padding-top: 0.8em;
+    font-weight: 600;
+    color: #1c2044;
+    font-size: 1.3em;
+    line-height: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+    
+}
+
+
+@media screen and (max-width: 1024px) {
+ .custom-logo { padding: 20px;}   
+    
+#filter-nav {
+    grid-template-columns: repeat( auto-fill, minmax(160px, 1fr));    
+    }
+
+#teamlist {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+#teamlist > div img {
+    width: 75%;
+    cursor: pointer;
+}
+#teamlist > div  .box-title {
+    font-size: 1.4em;
+}
+#trenerinfo    {        grid-template-columns: 2fr 3fr;}
+    
+#timetable-col1 > div, #timetable-col2> div {     font-size: 0.9em;  vertical-align: middle;}     
+    
+    
+#links-button {
+    grid-template-columns: repeat(1, 1fr);
+}
+}
+
+
+@media screen and (max-width: 920px) {
+#price-nav > div a, #price-nav-main > div a {
+    line-height: 120%;
+    min-height: 5em;
+}
+.breadcrumbs {
+    padding: 0;
+}
+.add_link {
+    margin: 40px auto;
+}
+#trenerinfo {
+    grid-template-columns: repeat(2, 1fr);
+}
+    
+    
+}
+
+@media (max-width: 767px)
+    {
+.desktop {
+    display: none !important;
+}
+.phone {
+    display: block !important;
+    padding: 20px;
+}
+h1, h2 {
+    text-align: center;
+}
+
+#teamlist {
+    grid-template-columns: repeat(2, 1fr);
+}
+        
+        
+/*trenerinfo*/
+#trenerinfo {
+    grid-template-columns: repeat(1, 1fr);
+}
+#trenerinfo> div {
+    padding: 0;
+    grid-gap: 0vw;
+    }
+.subzag, .subzag h1 {
+    text-align: center;
+}
+
+   #price-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    grid-gap: 1vw;
+    padding: 1em 0;
+}  
+        
+}
+
+
+
+
+
+@media (max-width: 420px)
+{
+
+.breadcrumbs {
+    padding: 0;
+}
+blockquote {
+    display: none;
+    height: 0;
+    visibility: hidden;
+}    
+
+ 
+    
+.add_link {
+    margin-bottom: 25px;
+}    
+    
+/*price*/
+    
+#price {
+    margin: 0 auto;
+    padding: 0;
+}    
+    
+#price-nav-main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    grid-gap: 1vw;
+}
+#price-nav-main > div {
+    vertical-align: middle;
+    background-color: #f1f1f1;
+    font-size: 1.1rem;
+}
+#price-nav-main > div img {
+    width: 65%;
+    cursor: pointer;
+    padding: 0.5em;
+}
+#price-nav-main > div a {
+    line-height: 120%;
+    min-height: 6em;
+    padding: 1.5em;
+}
+  #price-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    grid-gap: 1vw;
+    padding: 1em 0;
+}
+#price-nav > div a {
+    line-height: 120%;
+    min-height: 5em;
+}
+#grid_price {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 0.5fr;
+    grid-gap: 1vw;
+}
+#grid_price b {
+    font-size: 1.1em;
+}  
+#grid_price .cena  strong {
+    color: #3A9AD9;
+    font-size: 1.2em;
+}
+    
+    
+/*filter*/
+#filter-nav {
+    grid-template-columns: 1fr;
+}   
+#filter-nav > div {
+ margin-top: 0.5em;
+    font-size: 1em;
+}    
+
+#teamlist {
+    grid-template-columns: repeat(1, 1fr);
+}    
+    
+    
+/*timetable*/
+#timetable-th, #timetable {
+    grid-template-columns: repeat(1, 1fr);
+}
+#timetable-col1 {
+    grid-template-columns: 1fr;
+}
+#timetable-col1 > div span {
+    display: inline;
+    height: auto;
+    visibility: visible;
+}
+#timetable-col1 > div {
+    border-bottom: none;
+    background-color: #fff;
+    font-size: 1.15rem;
+    line-height: 100%;
+    border-top: 2px solid  #3a9ad9;
+    padding: 1em 0;
+}
+#timetable-col2 >div {
+    vertical-align: middle;
+    font-weight: bold;
+    background-color: rgba(241,241,241,0.50);
+    color: #1c2044;
+    font-size: 0.8rem;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+    text-align: center;
+}
+
+    
+#links-button {
+    grid-template-columns: repeat(1, 1fr);
+}
+#links-button  > div {
+    text-align: center;
+    padding: 0;
+    margin: 1em 0;
+}
+
+/* service */    
+#content-price h2, .subzag {
+    text-align: center;
+}    
+
+  
+    
+.badge {
+    font-size: 0.8rem;
+}
+ 
+    footer {margin-top:0.5em;}
+    
+}
+
+@media (max-width: 360px)
+{
+
+h1 {
+    font-size: 28px;
+}
